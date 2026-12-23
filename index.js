@@ -3,7 +3,7 @@ const bedrock = require('bedrock-protocol');
 
 const HOST = 'mineone.mineserver.uno';
 const PORT = 50492;
-const USERNAME = 'bot-afk';
+const USERNAME = 'AwayBud(bot)';
 
 http.createServer((req, res) => {
   res.writeHead(200, { 'Content-Type': 'text/plain' });
